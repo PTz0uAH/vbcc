@@ -1478,7 +1478,7 @@ void gen_IC(np p,int ltrue,int lfalse)
         new->q2.val.vmax=sz; /*  Groesse der Parameter auf dem Stack */
         add_IC(new);
 
-	//pric2(stdout,new);
+	/*pric2(stdout,new);*/
 
         if(optflags&2){
             while(rl){

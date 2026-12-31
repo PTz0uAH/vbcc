@@ -1525,8 +1525,8 @@ void local_regs(flowgraph *fg)
     for(i=1;i<=MAXR;i++){lregv[i]=0; regu[i]=(regsa[i]==REGSA_NEVER); lfg->regv[i]=0;}
     memset(&lfg->regused,0,RSIZE);
     lfg->calls=0;
-    //    if(lfg==fg&&!lfg->in) is_header=1; else is_header=0;
-    /* unmark registers used as register arguments */
+    /*    if(lfg==fg&&!lfg->in) is_header=1; else is_header=0;
+     unmark registers used as register arguments */
     memcpy(bregs,bregsm,sizeof(bregs));
     for(p=lfg->start;p;p=p->next){
       if((p->z.flags&VAR)&&!*p->z.v->identifier&&p->z.v->reg!=0) BCLR(bregs,abs(p->z.v->reg));

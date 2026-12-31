@@ -2621,18 +2621,18 @@ int alg_opt(np p,type *ttyp)
 	{
 	  type st={0};
 	  if(!zmeqto(sizetab[CHAR],sizetab[SHORT])){
-	    //if(f==AND&&(!ttyp||(ttyp->flags&NQ)>CHAR)&&shortcut(AND,CHAR)&&zumleq(u2,t_max[CHAR]))
-	    //st.flags=CHAR;
+	    /*if(f==AND&&(!ttyp||(ttyp->flags&NQ)>CHAR)&&shortcut(AND,CHAR)&&zumleq(u2,t_max[CHAR]))
+	    st.flags=CHAR;*/
 	    if(f==AND&&(!ttyp||(ttyp->flags&NQ)>CHAR)/*&&(p->ntyp->flags&UNSIGNED)*/&&shortcut(AND,UNSIGNED|CHAR)&&zumleq(u2,tu_max[CHAR]))
 	      st.flags=UNSIGNED|CHAR;
 	  }
 	  if(!zmeqto(sizetab[SHORT],sizetab[INT])){
-	    //if(f==AND&&(!ttyp||(ttyp->flags&NQ)>SHORT)&&shortcut(AND,SHORT)&&zumleq(s2,t_max[SHORT]))
-	    //st.flags=SHORT;
+	    /*if(f==AND&&(!ttyp||(ttyp->flags&NQ)>SHORT)&&shortcut(AND,SHORT)&&zumleq(s2,t_max[SHORT]))
+	    st.flags=SHORT;*/
 	    if(f==AND&&(!ttyp||(ttyp->flags&NQ)>SHORT)/*&&(p->ntyp->flags&UNSIGNED)*/&&shortcut(AND,UNSIGNED|SHORT)&&zumleq(u2,tu_max[SHORT]))
 	      st.flags=UNSIGNED|SHORT;
 	  }
-	  //if(!ttyp&&(p->left->ntyp->flags&NQ)>INT) st.flags=0;
+	  /*if(!ttyp&&(p->left->ntyp->flags&NQ)>INT) st.flags=0;*/
 	  if(st.flags){
 	    int ret;type *otyp;np n;
 	    if(!p->ntyp) ierror(0);

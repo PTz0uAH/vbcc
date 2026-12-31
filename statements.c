@@ -1019,7 +1019,7 @@ void continue_statement(void)
 /* removed */
 #endif
   if(cont_label==0){error(145);return;}
-  //if(block_vla[nesting]) freevl();
+  /*if(block_vla[nesting]) freevl();*/
   new=new_IC();
   new->code=BRA;
   new->typf=cont_label;
@@ -1037,7 +1037,7 @@ void break_statement(void)
 /* removed */
 #endif
   if(break_label==0){error(146);return;}
-  //if(block_vla[nesting]) freevl();
+  /*if(block_vla[nesting]) freevl();*/
   new=new_IC();
   new->code=BRA;
   new->typf=break_label;
